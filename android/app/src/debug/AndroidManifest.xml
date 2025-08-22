@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Debug-specific optimizations -->
+    <application
+        android:debuggable="true"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        tools:ignore="HardcodedDebugMode">
+        
+        <!-- Disable strict mode for faster debugging -->
+        <meta-data
+            android:name="android.strictmode.visual"
+            android:value="false" />
+        <meta-data
+            android:name="android.strictmode.disable"
+            android:value="true" />
+    </application>
+
+</manifest>
